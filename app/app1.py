@@ -61,7 +61,7 @@ if submitted:
     pred = model.predict(X_input)
     job_title = labels.inverse_transform(pred)[0]
 
-    st.success(f"💼 **Recommended Job:** {job_title}")
+    st.success(f"💼 **Recommended job:** {job_title}")
 
     # Confidence / Probability (if classifier supports it)
     if hasattr(model, "predict_proba"):
